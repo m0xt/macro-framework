@@ -1,19 +1,19 @@
 {
   "date": "2026-11-30",
-  "build_time_utc": "2026-11-30 05:01 UTC",
+  "build_time_utc": "2026-11-30 06:30 UTC",
   "mrmi": {
-    "composite": -0.6023011073633152,
+    "composite": -0.592931522780967,
     "state": "red"
   },
   "components": {
-    "gii_fast": -0.5069419437844975,
+    "gii_fast": -0.4788331900367397,
     "fincon": -1.7270039178976726,
-    "breadth": 0.4270425395922245
+    "breadth": 0.42704253959151145
   },
   "mrci": {
     "composite": 0.4696486443612857,
     "real_economy": -0.6441971870867316,
-    "credit_money": -0.5403834892534136,
+    "credit_money": -0.8547237106592176,
     "markets": null,
     "labor": 1.583494475809303
   },
@@ -21,27 +21,10 @@
   "growth_impulse_drilldown": {
     "intro": "Growth Impulses asks whether global growth/risk appetite is accelerating or fading.",
     "sort_note": "Rows sort by absolute current z-score (|current z|), so the strongest positive or negative signals rise first; 7-day contribution is still proxied as each input's 7-day fast z-score change divided by the 10 growth-impulse components.",
-    "score": -0.5069,
+    "score": -0.4788,
     "supportive_count": 3,
     "drag_count": 7,
     "rows": [
-      {
-        "key": "COPPER",
-        "label": "Copper",
-        "group": "Growth/commodities",
-        "source": "HG=F copper futures",
-        "explanation": "Cyclical commodity proxy for industrial and global growth demand.",
-        "unit": "price",
-        "trend_type": "roc",
-        "current": 5.517,
-        "trend_21d": -11.2737,
-        "trend_126d": -12.7057,
-        "z_21d": -1.749,
-        "z_126d": -1.9993,
-        "z_change_7d": 0.7221,
-        "z_change_30d": -0.8002,
-        "contribution_7d": 0.07221
-      },
       {
         "key": "BAML_INV",
         "label": "HY spread inverted",
@@ -58,6 +41,23 @@
         "z_change_7d": -0.1132,
         "z_change_30d": -1.1719,
         "contribution_7d": -0.01132
+      },
+      {
+        "key": "COPPER",
+        "label": "Copper",
+        "group": "Growth/commodities",
+        "source": "HG=F copper futures",
+        "explanation": "Cyclical commodity proxy for industrial and global growth demand.",
+        "unit": "price",
+        "trend_type": "roc",
+        "current": 5.6375,
+        "trend_21d": -9.3358,
+        "trend_126d": -10.7991,
+        "z_21d": -1.4679,
+        "z_126d": -1.8156,
+        "z_change_7d": 1.0032,
+        "z_change_30d": -0.5191,
+        "contribution_7d": 0.10032
       },
       {
         "key": "WEI",
@@ -198,11 +198,11 @@
     ],
     "brief": [
       "Growth Impulses improved over the latest week, led by VIX inverted (+0.20 contribution points).",
-      "At -0.51, GII is currently weighing on MMI.",
+      "At -0.48, GII is currently weighing on MMI.",
       "Support currently comes from WEI (+1.29z) and VIX inverted (+0.58z).",
-      "The main drag is Copper (-1.75z) and HY spread inverted (-1.70z).",
+      "The main drag is HY spread inverted (-1.70z) and Copper (-1.47z).",
       "Input breadth is broadly negative: 3 of 10 inputs are positive and 7 inputs are negative.",
-      "The next read improves if Copper mean-reverts and support broadens; it gets worse if WEI fails to hold or the current drags deepen."
+      "The next read improves if HY spread inverted mean-reverts and support broadens; it gets worse if WEI fails to hold or the current drags deepen."
     ]
   },
   "sector_breadth_drilldown": {
@@ -370,13 +370,13 @@
     ]
   },
   "mrmi_combined": {
-    "value": -0.8525603135611983,
+    "value": -0.8431907289788501,
     "state": "RISK-OFF",
     "legacy_state": "CASH",
     "exposure": 0.0,
     "cash_threshold": -0.5,
     "long_threshold": 0.25,
-    "momentum": -0.6023011073633152,
+    "momentum": -0.592931522780967,
     "stress_intensity": 0.0005184123957661626,
     "stress_score": 0.005184123957661626,
     "growth_weakness": 0.006917902374061979,
@@ -406,13 +406,13 @@
   "underliers": {
     "^GSPC": 7297.490234375,
     "IWM": 273.7900085449219,
-    "BTC-USD": 60337.51171875,
+    "BTC-USD": 60006.37109375,
     "^VIX": 23.809999465942383,
     "^MOVE": 95.30000305175781,
     "^TNX": 4.935999870300293,
     "HYG": 76.61000061035156,
-    "HG=F": 5.517000198364258,
-    "GC=F": 3639.60009765625,
+    "HG=F": 5.637499809265137,
+    "GC=F": 3692.699951171875,
     "DBC": 29.549999237060547,
     "DGS10": 4.85,
     "DGS2": 4.61,
@@ -426,6 +426,6 @@
     "DTWEXBGS": 123.5978,
     "WALCL": 6732044.0,
     "WTREGEN": 902038.0,
-    "RRPONTSYD": 0.35
+    "RRPONTSYD": null
   }
 }
